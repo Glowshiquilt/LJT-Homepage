@@ -25,8 +25,10 @@ I am a first-year Ph.D. candidate in Computer Science at the Hong Kong Universit
 - **Research Intern, Shanghai AI Lab** (June 2023 – December 2023)
   - Advised by Prof. Yu Cheng.
 
-My research interests include:
+## Research Interests
 
+- Natural Language Processing
+- Machine Learning
 - LLM Reasoning and Reinforcement Learning
 - Hallucination in Vision-Language Models (VLM)
 - LLM Truthfulness and Interpretability
