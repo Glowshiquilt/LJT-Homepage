@@ -9,7 +9,7 @@ redirect_from:
 
 # Junteng Liu
 
-Junteng Liu is a first-year PhD candidate at the HKUST NLP Group. His research focuses on natural language processing and machine learning, with research interests in LLM reasoning and reinforcement learning, hallucination in vision-language models (VLMs), and LLM truthfulness and interpretability.
+Junteng Liu is a first-year PhD candidate at the HKUST NLP Group. Junteng Liu's research focuses on natural language processing and machine learning, with research interests in LLM reasoning and reinforcement learning, hallucination in vision-language models (VLMs), and LLM truthfulness and interpretability.
 
 ## Academic Background
 
